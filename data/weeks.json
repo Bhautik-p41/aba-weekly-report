@@ -605,9 +605,22 @@
 "requested": 241,
 "attempted": 281,
 "successful": 205,
-"failed": 36,
+"failed": 35,
 "data_issue": 24,
 "actual_failure": 12,
+"active_days": 6
+},
+{
+"week_start": "2026-11-02",
+"week_end": "2026-11-08",
+"tab": "Weekly report(02 November -  08 November)",
+"label": "02 Nov \u2013 08 Nov 2026",
+"requested": 582,
+"attempted": 597,
+"successful": 543,
+"failed": 39,
+"data_issue": 22,
+"actual_failure": 17,
 "active_days": 6
 }
 ]

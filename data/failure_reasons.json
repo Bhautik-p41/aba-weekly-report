@@ -12270,5 +12270,189 @@
 "reason": "Automation Started - Bot - The Entity Name must NOT contain any of the following designations",
 "count": 1,
 "key": "2026-10-26|Wyoming|LLC Formation|Automation Started - Bot - The Entity Name must NOT contain any of the following designations"
+},
+{
+"week_start": "2026-11-02",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during Member and state selection page and Client name with SSN information page",
+"count": 3,
+"key": "2026-11-02|A_EIN|EIN Application - Fulfillment|Failed during Member and state selection page and Client name with SSN information page"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "Annual List",
+"reason": "Unknown/Empty entity structure, expected Manager-managed or Member-managed",
+"count": 1,
+"key": "2026-11-02|California|Annual List|Unknown/Empty entity structure, expected Manager-managed or Member-managed"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed before payment process - Error: failed to find element matching selector \"#root > div > div.content > div > main > div > a\"",
+"count": 2,
+"key": "2026-11-02|California|CA SOI Fulfillment|Failed before payment process - Error: failed to find element matching selector \"#root > div > div.content > div > main > div > a\""
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed in member/manager Step - Error: failed to find element matching selector \"#wizard-body-scroll-container > form > div.section > div\u2026",
+"count": 1,
+"key": "2026-11-02|California|CA SOI Fulfillment|Failed in member/manager Step - Error: failed to find element matching selector \"#wizard-body-scroll-container > form > div.section > div\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed to login - Okta username field did not appear within 60 seconds on",
+"count": 1,
+"key": "2026-11-02|California|CA SOI Fulfillment|Failed to login - Okta username field did not appear within 60 seconds on"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed while searching the entity and redirecting to SOI page - Error: failed to find element matching selector \"tr.div-table-row td:firs\u2026",
+"count": 1,
+"key": "2026-11-02|California|CA SOI Fulfillment|Failed while searching the entity and redirecting to SOI page - Error: failed to find element matching selector \"tr.div-table-row td:firs\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed while uploading unfiled article to box - this.paymentPrice.replaceAll is not a function",
+"count": 2,
+"key": "2026-11-02|California|CA SOI Fulfillment|Failed while uploading unfiled article to box - this.paymentPrice.replaceAll is not a function"
+},
+{
+"week_start": "2026-11-02",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Falied to Navigate to the California sos Site - net::ERR_TUNNEL_CONNECTION_FAILED at",
+"count": 1,
+"key": "2026-11-02|California|CA SOI Fulfillment|Falied to Navigate to the California sos Site - net::ERR_TUNNEL_CONNECTION_FAILED at"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Logging In - Bot - Shopping cart page did not open to save the pending items for later",
+"count": 1,
+"key": "2026-11-02|Nevada|Annual List|Failed Logging In - Bot - Shopping cart page did not open to save the pending items for later"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Download approval document option is not available for the filed record NV261104N06441",
+"count": 1,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Documentation - Bot - Download approval document option is not available for the filed record NV261104N06441"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Element is not available on the page, //tr[@role='row' and .//*[contains(normalize-space(text()),\u2026",
+"count": 7,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Documentation - Bot - Element is not available on the page, //tr[@role='row' and .//*[contains(normalize-space(text()),\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - No records available on the dashboard for the filed record NV261105N05317",
+"count": 1,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Documentation - Bot - No records available on the dashboard for the filed record NV261105N05317"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026",
+"count": 2,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026",
+"count": 3,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Officer information page is not available",
+"count": 2,
+"key": "2026-11-02|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Officer information page is not available"
+},
+{
+"week_start": "2026-11-02",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to add new RA address - Browser session was lost during \"CLICK [0] i.fa.fa-trash-o.fa-lg\" - BROWSER DISCONNECTED",
+"count": 1,
+"key": "2026-11-02|Washington|Annual List|Failed to add new RA address - Browser session was lost during \"CLICK [0] i.fa.fa-trash-o.fa-lg\" - BROWSER DISCONNECTED"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026",
+"count": 1,
+"key": "2026-11-02|Wyoming|Annual List|Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Waiting for selector `#creditPaymentFrame` failed:\u2026",
+"count": 2,
+"key": "2026-11-02|Wyoming|Annual List|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Waiting for selector `#creditPaymentFrame` failed:\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active.",
+"count": 1,
+"key": "2026-11-02|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active."
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 2,
+"key": "2026-11-02|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026",
+"count": 1,
+"key": "2026-11-02|Wyoming|Annual List|Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "No failure message in bot log",
+"count": 1,
+"key": "2026-11-02|Wyoming|Annual List|No failure message in bot log"
+},
+{
+"week_start": "2026-11-02",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026",
+"count": 1,
+"key": "2026-11-02|Wyoming|Annual List|Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026"
 }
 ]
