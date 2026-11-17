@@ -12454,5 +12454,205 @@
 "reason": "Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026",
 "count": 1,
 "key": "2026-11-02|Wyoming|Annual List|Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during Member and state selection page and Client name with SSN information page",
+"count": 1,
+"key": "2026-11-09|A_EIN|EIN Application - Fulfillment|Failed during Member and state selection page and Client name with SSN information page"
+},
+{
+"week_start": "2026-11-09",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "Failed in member/manager Step - Error: failed to find element matching selector \"#wizard-body-scroll-container > form > div.section > div\u2026",
+"count": 1,
+"key": "2026-11-09|California|CA SOI Fulfillment|Failed in member/manager Step - Error: failed to find element matching selector \"#wizard-body-scroll-container > form > div.section > div\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "California",
+"service": "CA SOI Fulfillment",
+"reason": "OSI already IN PROGRESS. Aborting execution.",
+"count": 3,
+"key": "2026-11-09|California|CA SOI Fulfillment|OSI already IN PROGRESS. Aborting execution."
+},
+{
+"week_start": "2026-11-09",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026",
+"count": 37,
+"key": "2026-11-09|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity NV20141693934 does not exist on the state we\u2026",
+"count": 1,
+"key": "2026-11-09|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity NV20141693934 does not exist on the state we\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity number is not available in salesforce for th\u2026",
+"count": 2,
+"key": "2026-11-09|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity number is not available in salesforce for th\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to retrieve member/manager information - Structure is set to neither Member-managed nor Manager-managed",
+"count": 1,
+"key": "2026-11-09|Washington|Annual List|Failed to retrieve member/manager information - Structure is set to neither Member-managed nor Manager-managed"
+},
+{
+"week_start": "2026-11-09",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to upload unfiled article - Element 0 of \"input[value='Add to Cart']\" never rendered",
+"count": 2,
+"key": "2026-11-09|Washington|Annual List|Failed to upload unfiled article - Element 0 of \"input[value='Add to Cart']\" never rendered"
+},
+{
+"week_start": "2026-11-09",
+"state": "Washington",
+"service": "Titanium LLC Fulfillment",
+"reason": "Failed to submit business type - Error: failed to find element matching selector \"#rdoDomestic\"",
+"count": 1,
+"key": "2026-11-09|Washington|Titanium LLC Fulfillment|Failed to submit business type - Error: failed to find element matching selector \"#rdoDomestic\""
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Bot - Unable to generate error screenshot PDF. There may be an issue saving the PDF.",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Bot - Unable to generate error screenshot PDF. There may be an issue saving the PDF."
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026",
+"count": 5,
+"key": "2026-11-09|Wyoming|Annual List|Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026",
+"count": 2,
+"key": "2026-11-09|Wyoming|Annual List|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active.",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active."
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Sub Status is not Current.",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Sub Status is not Current."
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 4,
+"key": "2026-11-09|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide a signature - Signature Page - Bot - Unable to click signature confirmation checkbox. The button may not be available o\u2026",
+"count": 6,
+"key": "2026-11-09|Wyoming|Annual List|Failed to provide a signature - Signature Page - Bot - Unable to click signature confirmation checkbox. The button may not be available o\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill mailing address line 1. The form field may have c\u2026",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill mailing address line 1. The form field may have c\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill state. The form field may have changed or the pag\u2026",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill state. The form field may have changed or the pag\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "JWT flow errored with status code 400",
+"count": 4,
+"key": "2026-11-09|Wyoming|Annual List|JWT flow errored with status code 400"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "No failure message in bot log",
+"count": 5,
+"key": "2026-11-09|Wyoming|Annual List|No failure message in bot log"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Unable to proceed: We were unable to parse the business address due to its format or complexity. Please verify the business street, city,\u2026",
+"count": 1,
+"key": "2026-11-09|Wyoming|Annual List|Unable to proceed: We were unable to parse the business address due to its format or complexity. Please verify the business street, city,\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026",
+"count": 2,
+"key": "2026-11-09|Wyoming|Annual List|Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "LLC Formation",
+"reason": "Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026",
+"count": 4,
+"key": "2026-11-09|Wyoming|LLC Formation|Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026"
+},
+{
+"week_start": "2026-11-09",
+"state": "Wyoming",
+"service": "Titanium LLC Fulfillment",
+"reason": "Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026",
+"count": 2,
+"key": "2026-11-09|Wyoming|Titanium LLC Fulfillment|Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026"
 }
 ]
