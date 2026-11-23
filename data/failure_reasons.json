@@ -12654,5 +12654,205 @@
 "reason": "Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026",
 "count": 2,
 "key": "2026-11-09|Wyoming|Titanium LLC Fulfillment|Automation Started - Bot - The Business Entity Name entered is not available in Wyoming because it is deceptively similar to an existing\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during Member and state selection page and Client name with SSN information page",
+"count": 1,
+"key": "2026-11-16|A_EIN|EIN Application - Fulfillment|Failed during Member and state selection page and Client name with SSN information page"
+},
+{
+"week_start": "2026-11-16",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Organizational Date and Article Sent dates are empty",
+"count": 1,
+"key": "2026-11-16|A_EIN|EIN Application - Fulfillment|Organizational Date and Article Sent dates are empty"
+},
+{
+"week_start": "2026-11-16",
+"state": "California",
+"service": "Annual List",
+"reason": "No failure message in bot log",
+"count": 1,
+"key": "2026-11-16|California|Annual List|No failure message in bot log"
+},
+{
+"week_start": "2026-11-16",
+"state": "California",
+"service": "Biennial List",
+"reason": "Failed while searching the entity and redirecting to SOI page - Request Access confirmation button not found",
+"count": 1,
+"key": "2026-11-16|California|Biennial List|Failed while searching the entity and redirecting to SOI page - Request Access confirmation button not found"
+},
+{
+"week_start": "2026-11-16",
+"state": "California",
+"service": "Biennial List",
+"reason": "Unknown/Empty entity structure, expected Manager-managed or Member-managed",
+"count": 2,
+"key": "2026-11-16|California|Biennial List|Unknown/Empty entity structure, expected Manager-managed or Member-managed"
+},
+{
+"week_start": "2026-11-16",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Logging In - Protocol error (Runtime.callFunctionOn): Session closed. Most likely the page has been closed.",
+"count": 1,
+"key": "2026-11-16|Nevada|Annual List|Failed Logging In - Protocol error (Runtime.callFunctionOn): Session closed. Most likely the page has been closed."
+},
+{
+"week_start": "2026-11-16",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026",
+"count": 28,
+"key": "2026-11-16|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026",
+"count": 1,
+"key": "2026-11-16|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Washington",
+"service": "Annual List",
+"reason": "An annual report cannot be filed more than 180 days in advance of the annual report due date, please file an amended annual report to mak\u2026",
+"count": 1,
+"key": "2026-11-16|Washington|Annual List|An annual report cannot be filed more than 180 days in advance of the annual report due date, please file an amended annual report to mak\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to login - Error: failed to find element matching selector \"div.ngdialog-content > div > button.ngdialog-button.btn-success\"",
+"count": 1,
+"key": "2026-11-16|Washington|Annual List|Failed to login - Error: failed to find element matching selector \"div.ngdialog-content > div > button.ngdialog-button.btn-success\""
+},
+{
+"week_start": "2026-11-16",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to login - The Washington login page did not render the login form",
+"count": 1,
+"key": "2026-11-16|Washington|Annual List|Failed to login - The Washington login page did not render the login form"
+},
+{
+"week_start": "2026-11-16",
+"state": "Washington",
+"service": "Annual List",
+"reason": "Failed to submit payment - Element 0 of \"input[type='button'][value='Print Receipt']\" never rendered",
+"count": 1,
+"key": "2026-11-16|Washington|Annual List|Failed to submit payment - Element 0 of \"input[type='button'][value='Print Receipt']\" never rendered"
+},
+{
+"week_start": "2026-11-16",
+"state": "Washington",
+"service": "Titanium LLC Fulfillment",
+"reason": "Duplicate request detected for Titanium LLC Fulfillment - Washington. This Osi request is already being processed on another server, so i\u2026",
+"count": 1,
+"key": "2026-11-16|Washington|Titanium LLC Fulfillment|Duplicate request detected for Titanium LLC Fulfillment - Washington. This Osi request is already being processed on another server, so i\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026",
+"count": 5,
+"key": "2026-11-16|Wyoming|Annual List|Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026",
+"count": 56,
+"key": "2026-11-16|Wyoming|Annual List|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Sub Status is not Current.",
+"count": 1,
+"key": "2026-11-16|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Sub Status is not Current."
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 5,
+"key": "2026-11-16|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill mailing address line 1. The form field may have c\u2026",
+"count": 1,
+"key": "2026-11-16|Wyoming|Annual List|Failed to provide the Principal address - Principal Address Page - Bot - Unable to fill mailing address line 1. The form field may have c\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026",
+"count": 2,
+"key": "2026-11-16|Wyoming|Annual List|Failed to provide the mailing address - Mailing Address Page - Bot - Unable to fill mailing address line 1. The form field may have chang\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "JWT flow errored with status code 400",
+"count": 1,
+"key": "2026-11-16|Wyoming|Annual List|JWT flow errored with status code 400"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "No failure message in bot log",
+"count": 1,
+"key": "2026-11-16|Wyoming|Annual List|No failure message in bot log"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Unable to proceed: We were unable to parse the business address due to its format or complexity. Please verify the business street, city,\u2026",
+"count": 2,
+"key": "2026-11-16|Wyoming|Annual List|Unable to proceed: We were unable to parse the business address due to its format or complexity. Please verify the business street, city,\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026",
+"count": 3,
+"key": "2026-11-16|Wyoming|Annual List|Unable to proceed: We were unable to parse the mailing address due to its format or complexity. Please verify the mailing street, city, s\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "LLC Formation",
+"reason": "Failed to complete the additional articles - Additional Articles Page - Bot - Unable to click signature checkbox 1. The button may not be\u2026",
+"count": 1,
+"key": "2026-11-16|Wyoming|LLC Formation|Failed to complete the additional articles - Additional Articles Page - Bot - Unable to click signature checkbox 1. The button may not be\u2026"
+},
+{
+"week_start": "2026-11-16",
+"state": "Wyoming",
+"service": "Titanium LLC Fulfillment",
+"reason": "Failed to get unFiled entity screenshot - Confirmation Page - Bot - Unable to fill first name on payment page. The form field may have ch\u2026",
+"count": 1,
+"key": "2026-11-16|Wyoming|Titanium LLC Fulfillment|Failed to get unFiled entity screenshot - Confirmation Page - Bot - Unable to fill first name on payment page. The form field may have ch\u2026"
 }
 ]
