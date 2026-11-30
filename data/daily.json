@@ -2270,5 +2270,29 @@
 "failed": 5,
 "data_issue": 1,
 "actual_failure": 4
+},
+{
+"date": "2026-11-23",
+"requested": 56,
+"successful": 27,
+"failed": 17,
+"data_issue": 16,
+"actual_failure": 1
+},
+{
+"date": "2026-11-24",
+"requested": 14,
+"successful": 6,
+"failed": 2,
+"data_issue": 2,
+"actual_failure": 0
+},
+{
+"date": "2026-11-25",
+"requested": 96,
+"successful": 7,
+"failed": 89,
+"data_issue": 83,
+"actual_failure": 6
 }
 ]

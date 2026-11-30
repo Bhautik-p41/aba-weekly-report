@@ -12854,5 +12854,341 @@
 "reason": "Failed to get unFiled entity screenshot - Confirmation Page - Bot - Unable to fill first name on payment page. The form field may have ch\u2026",
 "count": 1,
 "key": "2026-11-16|Wyoming|Titanium LLC Fulfillment|Failed to get unFiled entity screenshot - Confirmation Page - Bot - Unable to fill first name on payment page. The form field may have ch\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Georgia",
+"service": "Titanium LLC Fulfillment",
+"reason": "Failed to Login - The entity exist already",
+"count": 1,
+"key": "2026-11-23|Georgia|Titanium LLC Fulfillment|Failed to Login - The entity exist already"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Logging In - Bot - Shopping cart items could not be saved for later",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Logging In - Bot - Shopping cart items could not be saved for later"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Checkout - Bot - Data issue - Trust account does not have sufficient balance for the payment of $350.00, available bala\u2026",
+"count": 18,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Checkout - Bot - Data issue - Trust account does not have sufficient balance for the payment of $350.00, available bala\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Checkout - Bot - Data issue - Trust account does not have sufficient balance for the payment of $700.00, available bala\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Checkout - Bot - Data issue - Trust account does not have sufficient balance for the payment of $700.00, available bala\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Document Upload or Review and Sign - Bot - Document upload page is not available",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Document Upload or Review and Sign - Bot - Document upload page is not available"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05022, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05022, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05026, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05026, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05030, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05030, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05038, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05038, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05041, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05041, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05049, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05049, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05052, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05052, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05060, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05060, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05074, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05074, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05080, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05080, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05094, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05094, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05105, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05105, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05111, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05111, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05122, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05122, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05131, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05131, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05154, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05154, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05167, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05167, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05180, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05180, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05200, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05200, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05243, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05243, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05263, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05263, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05327, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05327, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05349, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05349, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05470, the approval document is not\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Documentation - Bot - Actions button is not available for the filed record NV261125N05470, the approval document is not\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026",
+"count": 21,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Annual List filing is not available for this entity\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026",
+"count": 11,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Business address is not available in salesforce for\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity E45433372024-2 does not exist on the state w\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity E45433372024-2 does not exist on the state w\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity NV20141693934 does not exist on the state we\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity NV20141693934 does not exist on the state we\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity number is not available in salesforce for th\u2026",
+"count": 2,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Entity number is not available in salesforce for th\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Officer state is not available in salesforce",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Officer state is not available in salesforce"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Structure is set to neither Member-managed nor Mana\u2026",
+"count": 1,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Data issue - Structure is set to neither Member-managed nor Mana\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "Failed Processing Entity Search, Business or Officer Information - Bot - Officer information page is not available",
+"count": 4,
+"key": "2026-11-23|Nevada|Annual List|Failed Processing Entity Search, Business or Officer Information - Bot - Officer information page is not available"
+},
+{
+"week_start": "2026-11-23",
+"state": "Nevada",
+"service": "Annual List",
+"reason": "JWT flow errored with status code 400",
+"count": 2,
+"key": "2026-11-23|Nevada|Annual List|JWT flow errored with status code 400"
+},
+{
+"week_start": "2026-11-23",
+"state": "Texas",
+"service": "LLC Formation",
+"reason": "Failed to Login - No element found for selector: input[name=\"client_id\"]",
+"count": 1,
+"key": "2026-11-23|Texas|LLC Formation|Failed to Login - No element found for selector: input[name=\"client_id\"]"
+},
+{
+"week_start": "2026-11-23",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026",
+"count": 15,
+"key": "2026-11-23|Wyoming|Annual List|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Unable to verify CAPTCHA. The verification may have\u2026"
+},
+{
+"week_start": "2026-11-23",
+"state": "Wyoming",
+"service": "LLC Formation",
+"reason": "Failed to provide a signature - Signature Page - Unable to verify CAPTCHA. The verification may have failed or timed out.",
+"count": 1,
+"key": "2026-11-23|Wyoming|LLC Formation|Failed to provide a signature - Signature Page - Unable to verify CAPTCHA. The verification may have failed or timed out."
+},
+{
+"week_start": "2026-11-23",
+"state": "Wyoming",
+"service": "LLC Formation",
+"reason": "Unable to fetch entity data for entity ID 8915d79b-2209-4180-96bb-e8581fd0308b. Please verify the entity exists and try again.",
+"count": 1,
+"key": "2026-11-23|Wyoming|LLC Formation|Unable to fetch entity data for entity ID 8915d79b-2209-4180-96bb-e8581fd0308b. Please verify the entity exists and try again."
 }
 ]
