@@ -618,7 +618,7 @@
 "requested": 582,
 "attempted": 597,
 "successful": 543,
-"failed": 16,
+"failed": 13,
 "data_issue": 22,
 "actual_failure": 17,
 "active_days": 6
@@ -631,7 +631,7 @@
 "requested": 847,
 "attempted": 857,
 "successful": 757,
-"failed": 35,
+"failed": 30,
 "data_issue": 24,
 "actual_failure": 66,
 "active_days": 6
@@ -644,7 +644,7 @@
 "requested": 598,
 "attempted": 610,
 "successful": 478,
-"failed": 92,
+"failed": 29,
 "data_issue": 76,
 "actual_failure": 44,
 "active_days": 5
@@ -657,9 +657,22 @@
 "requested": 148,
 "attempted": 173,
 "successful": 40,
-"failed": 108,
+"failed": 6,
 "data_issue": 101,
 "actual_failure": 7,
 "active_days": 3
+},
+{
+"week_start": "2026-11-30",
+"week_end": "2026-12-06",
+"tab": "Weekly report(30 November - 06 December)",
+"label": "30 Nov \u2013 06 Dec 2026",
+"requested": 627,
+"attempted": 661,
+"successful": 508,
+"failed": 119,
+"data_issue": 94,
+"actual_failure": 25,
+"active_days": 5
 }
 ]
