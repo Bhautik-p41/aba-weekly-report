@@ -670,9 +670,22 @@
 "requested": 627,
 "attempted": 661,
 "successful": 508,
-"failed": 119,
+"failed": 117,
 "data_issue": 94,
 "actual_failure": 25,
+"active_days": 5
+},
+{
+"week_start": "2026-12-07",
+"week_end": "2026-12-13",
+"tab": "Weekly report(07 December - 13 December)",
+"label": "07 Dec \u2013 13 Dec 2026",
+"requested": 916,
+"attempted": 948,
+"successful": 840,
+"failed": 76,
+"data_issue": 47,
+"actual_failure": 29,
 "active_days": 5
 }
 ]

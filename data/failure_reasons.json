@@ -13454,5 +13454,189 @@
 "reason": "Failed to provide the required details - Details Date Selection Page - Bot - Unable to fill registered agent name. The form field may hav\u2026",
 "count": 1,
 "key": "2026-11-30|Wyoming|Titanium LLC Fulfillment|Failed to provide the required details - Details Date Selection Page - Bot - Unable to fill registered agent name. The form field may hav\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026",
+"count": 4,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed during initial payment process - Payment Page - Bot - Unable to fill first name on payment page. The form field may have changed o\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed during initial payment process - Payment Page - this.paymentPrice.replaceAll is not a function",
+"count": 6,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed during initial payment process - Payment Page - this.paymentPrice.replaceAll is not a function"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - CAPTCHA FAILED",
+"count": 8,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - CAPTCHA FAILED"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Waiting for selector `#creditPaymentFrame` failed:\u2026",
+"count": 3,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to download Annual Report or Annual Report Receipt - Payment Successful Page - Waiting for selector `#creditPaymentFrame` failed:\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active.",
+"count": 1,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to get the Business Name Search Page - Bot - Annual Reports cannot be filed when the Entity Status is not Active."
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 3,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to get the Business Name Search Page - Bot - Invalid Filing Number.",
+"count": 14,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to get the Business Name Search Page - Bot - Invalid Filing Number."
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to launch the browser process!",
+"count": 1,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to launch the browser process!"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to provide a signature - Signature Page - Error: failed to find element matching selector \"#chkSignature\"",
+"count": 8,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to provide a signature - Signature Page - Error: failed to find element matching selector \"#chkSignature\""
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "read ECONNRESET",
+"count": 1,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal|read ECONNRESET"
+},
+{
+"week_start": "2026-12-07",
+"state": "(Unspecified)",
+"service": "WY Statutory Trust Renewal Fulfillment",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 10,
+"key": "2026-12-07|(Unspecified)|WY Statutory Trust Renewal Fulfillment|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Cannot read properties of null (reading 'toUpperCase')",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Cannot read properties of null (reading 'toUpperCase')"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during Member and state selection page and Client name with SSN information page",
+"count": 4,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Failed during Member and state selection page and Client name with SSN information page"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during company type selection page and Members and state selection page",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Failed during company type selection page and Members and state selection page"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed during selection of business behavior page and Verify Information page",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Failed during selection of business behavior page and Verify Information page"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed to get the Business Name Search Page - Bot - A Business Entity cound not be found for the Filing ID provided.",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Failed to get the Business Name Search Page - Bot - A Business Entity cound not be found for the Filing ID provided."
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Failed to open EIN Website page",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Failed to open EIN Website page"
+},
+{
+"week_start": "2026-12-07",
+"state": "A_EIN",
+"service": "EIN Application - Fulfillment",
+"reason": "Signed SS 4 EIN Auth Received is required",
+"count": 1,
+"key": "2026-12-07|A_EIN|EIN Application - Fulfillment|Signed SS 4 EIN Auth Received is required"
+},
+{
+"week_start": "2026-12-07",
+"state": "California",
+"service": "Biennial List",
+"reason": "Falied to Navigate to the California sos Site - net::ERR_TUNNEL_CONNECTION_FAILED at",
+"count": 2,
+"key": "2026-12-07|California|Biennial List|Falied to Navigate to the California sos Site - net::ERR_TUNNEL_CONNECTION_FAILED at"
+},
+{
+"week_start": "2026-12-07",
+"state": "California",
+"service": "Biennial List",
+"reason": "Invalid Mailing Address",
+"count": 1,
+"key": "2026-12-07|California|Biennial List|Invalid Mailing Address"
+},
+{
+"week_start": "2026-12-07",
+"state": "California",
+"service": "Biennial List",
+"reason": "No failure message in bot log",
+"count": 2,
+"key": "2026-12-07|California|Biennial List|No failure message in bot log"
+},
+{
+"week_start": "2026-12-07",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026",
+"count": 1,
+"key": "2026-12-07|Wyoming|Annual List|Failed to get the Business Name Search Page - Bot - Cannot file an Annual Report more than 120 days in advance of the next annual report\u2026"
+},
+{
+"week_start": "2026-12-07",
+"state": "Wyoming",
+"service": "Annual List",
+"reason": "Failed to provide a signature - Signature Page - Bot - Unable to click signature confirmation checkbox. The button may not be available o\u2026",
+"count": 1,
+"key": "2026-12-07|Wyoming|Annual List|Failed to provide a signature - Signature Page - Bot - Unable to click signature confirmation checkbox. The button may not be available o\u2026"
 }
 ]
