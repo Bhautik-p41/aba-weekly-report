@@ -925,8 +925,8 @@
 "actual_failure": 21,
 "week_start": "2026-12-07",
 "note_data_issue": "14 - Invalid filing number\n13 - Filed too early (more than 120 days in advance)\n1 - Entity not active",
-"note_actual": "",
-"notes": "Data issue: 14 - Invalid filing number\n13 - Filed too early (more than 120 days in advance)\n1 - Entity not active",
+"note_actual": "Captcha failure and redirection failure - will check once all items processed",
+"notes": "Data issue: 14 - Invalid filing number\n13 - Filed too early (more than 120 days in advance)\n1 - Entity not active\nBot failure: Captcha failure and redirection failure - will check once all items processed",
 "key": "2026-12-07|(Unspecified)|WY Statutory Trust Annual Renewal"
 },
 {
@@ -939,9 +939,9 @@
 "data_issue": 8,
 "actual_failure": 2,
 "week_start": "2026-12-07",
-"note_data_issue": "",
-"note_actual": "",
-"notes": "",
+"note_data_issue": "Cannot file an Annual Report more than 120 days in advance of the next annual report due date",
+"note_actual": "Redirection failure",
+"notes": "Data issue: Cannot file an Annual Report more than 120 days in advance of the next annual report due date\nBot failure: Redirection failure",
 "key": "2026-12-07|(Unspecified)|WY Statutory Trust Renewal Fulfillment"
 },
 {
@@ -954,9 +954,9 @@
 "data_issue": 5,
 "actual_failure": 5,
 "week_start": "2026-12-07",
-"note_data_issue": "",
-"note_actual": "",
-"notes": "",
+"note_data_issue": "1 - Bot filed\n1 - Too many requests per day\n2 - 101 error\n1 - Address parse issues",
+"note_actual": "Bot detected",
+"notes": "Data issue: 1 - Bot filed\n1 - Too many requests per day\n2 - 101 error\n1 - Address parse issues\nBot failure: Bot detected",
 "key": "2026-12-07|A_EIN|EIN Application - Fulfillment"
 },
 {
@@ -984,9 +984,9 @@
 "data_issue": 4,
 "actual_failure": 1,
 "week_start": "2026-12-07",
-"note_data_issue": "",
-"note_actual": "",
-"notes": "",
+"note_data_issue": "1 - Invalid mailing address\n3 - Access requested",
+"note_actual": "Proxy failure",
+"notes": "Data issue: 1 - Invalid mailing address\n3 - Access requested\nBot failure: Proxy failure",
 "key": "2026-12-07|California|Biennial List"
 },
 {
@@ -1014,9 +1014,9 @@
 "data_issue": 2,
 "actual_failure": 0,
 "week_start": "2026-12-07",
-"note_data_issue": "",
+"note_data_issue": "2 - Cannot file an Annual Report more than 120 days in advance of the next annual report due date",
 "note_actual": "",
-"notes": "",
+"notes": "Data issue: 2 - Cannot file an Annual Report more than 120 days in advance of the next annual report due date",
 "key": "2026-12-07|Wyoming|Annual List"
 },
 {
