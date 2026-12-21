@@ -2374,5 +2374,45 @@
 "failed": 2,
 "data_issue": 1,
 "actual_failure": 1
+},
+{
+"date": "2026-12-14",
+"requested": 159,
+"successful": 149,
+"failed": 9,
+"data_issue": 5,
+"actual_failure": 4
+},
+{
+"date": "2026-12-15",
+"requested": 311,
+"successful": 295,
+"failed": 16,
+"data_issue": 10,
+"actual_failure": 6
+},
+{
+"date": "2026-12-16",
+"requested": 266,
+"successful": 245,
+"failed": 21,
+"data_issue": 19,
+"actual_failure": 2
+},
+{
+"date": "2026-12-17",
+"requested": 79,
+"successful": 50,
+"failed": 28,
+"data_issue": 19,
+"actual_failure": 9
+},
+{
+"date": "2026-12-18",
+"requested": 12,
+"successful": 8,
+"failed": 4,
+"data_issue": 0,
+"actual_failure": 4
 }
 ]
