@@ -10,7 +10,8 @@
 "failed": 109,
 "data_issue": 148,
 "actual_failure": 43,
-"active_days": 7
+"active_days": 7,
+"website_down": 0
 },
 {
 "week_start": "2025-12-15",
@@ -23,7 +24,8 @@
 "failed": 154,
 "data_issue": 129,
 "actual_failure": 28,
-"active_days": 7
+"active_days": 7,
+"website_down": 0
 },
 {
 "week_start": "2025-12-22",
@@ -36,7 +38,8 @@
 "failed": 18,
 "data_issue": 9,
 "actual_failure": 13,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2025-12-29",
@@ -49,7 +52,8 @@
 "failed": 8,
 "data_issue": 7,
 "actual_failure": 2,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-01-05",
@@ -62,7 +66,8 @@
 "failed": 19,
 "data_issue": 1,
 "actual_failure": 0,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-01-12",
@@ -75,7 +80,8 @@
 "failed": 37,
 "data_issue": 34,
 "actual_failure": 20,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-01-19",
@@ -88,7 +94,8 @@
 "failed": 28,
 "data_issue": 23,
 "actual_failure": 26,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-01-26",
@@ -101,7 +108,8 @@
 "failed": 14,
 "data_issue": 14,
 "actual_failure": 20,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-02-02",
@@ -114,7 +122,8 @@
 "failed": 22,
 "data_issue": 119,
 "actual_failure": 21,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-02-09",
@@ -127,7 +136,8 @@
 "failed": 74,
 "data_issue": 37,
 "actual_failure": 60,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-02-16",
@@ -140,7 +150,8 @@
 "failed": 28,
 "data_issue": 8,
 "actual_failure": 28,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-02-23",
@@ -153,7 +164,8 @@
 "failed": 189,
 "data_issue": 0,
 "actual_failure": 0,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-03-02",
@@ -166,7 +178,8 @@
 "failed": 245,
 "data_issue": 0,
 "actual_failure": 0,
-"active_days": 7
+"active_days": 7,
+"website_down": 0
 },
 {
 "week_start": "2026-03-09",
@@ -179,7 +192,8 @@
 "failed": 270,
 "data_issue": 570,
 "actual_failure": 502,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-03-16",
@@ -192,7 +206,8 @@
 "failed": 51,
 "data_issue": 336,
 "actual_failure": 48,
-"active_days": 7
+"active_days": 7,
+"website_down": 0
 },
 {
 "week_start": "2026-03-23",
@@ -205,7 +220,8 @@
 "failed": 252,
 "data_issue": 1042,
 "actual_failure": 39,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-03-30",
@@ -218,7 +234,8 @@
 "failed": 302,
 "data_issue": 251,
 "actual_failure": 107,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-04-06",
@@ -231,7 +248,8 @@
 "failed": 100,
 "data_issue": 84,
 "actual_failure": 67,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-04-13",
@@ -244,7 +262,8 @@
 "failed": 362,
 "data_issue": 250,
 "actual_failure": 176,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-04-20",
@@ -257,7 +276,8 @@
 "failed": 148,
 "data_issue": 112,
 "actual_failure": 76,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-04-27",
@@ -270,7 +290,8 @@
 "failed": 57,
 "data_issue": 57,
 "actual_failure": 38,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-05-04",
@@ -283,7 +304,8 @@
 "failed": 56,
 "data_issue": 48,
 "actual_failure": 20,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-05-11",
@@ -296,7 +318,8 @@
 "failed": 37,
 "data_issue": 32,
 "actual_failure": 13,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-05-18",
@@ -309,7 +332,8 @@
 "failed": 39,
 "data_issue": 32,
 "actual_failure": 16,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-05-25",
@@ -322,7 +346,8 @@
 "failed": 31,
 "data_issue": 15,
 "actual_failure": 21,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-06-01",
@@ -335,7 +360,8 @@
 "failed": 39,
 "data_issue": 24,
 "actual_failure": 18,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-06-08",
@@ -348,7 +374,8 @@
 "failed": 31,
 "data_issue": 20,
 "actual_failure": 12,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-06-15",
@@ -361,7 +388,8 @@
 "failed": 20,
 "data_issue": 12,
 "actual_failure": 10,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-06-22",
@@ -374,7 +402,8 @@
 "failed": 11,
 "data_issue": 11,
 "actual_failure": 3,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-06-29",
@@ -387,7 +416,8 @@
 "failed": 15,
 "data_issue": 8,
 "actual_failure": 9,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-07-06",
@@ -400,7 +430,8 @@
 "failed": 34,
 "data_issue": 18,
 "actual_failure": 26,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-07-13",
@@ -413,7 +444,8 @@
 "failed": 36,
 "data_issue": 21,
 "actual_failure": 40,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-07-20",
@@ -426,7 +458,8 @@
 "failed": 42,
 "data_issue": 25,
 "actual_failure": 35,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-07-27",
@@ -439,7 +472,8 @@
 "failed": 24,
 "data_issue": 13,
 "actual_failure": 25,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-08-03",
@@ -452,7 +486,8 @@
 "failed": 43,
 "data_issue": 27,
 "actual_failure": 35,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-08-10",
@@ -465,7 +500,8 @@
 "failed": 64,
 "data_issue": 42,
 "actual_failure": 51,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-08-17",
@@ -478,7 +514,8 @@
 "failed": 33,
 "data_issue": 33,
 "actual_failure": 15,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-08-24",
@@ -491,7 +528,8 @@
 "failed": 31,
 "data_issue": 27,
 "actual_failure": 12,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-08-31",
@@ -504,7 +542,8 @@
 "failed": 32,
 "data_issue": 40,
 "actual_failure": 9,
-"active_days": 7
+"active_days": 7,
+"website_down": 0
 },
 {
 "week_start": "2026-09-07",
@@ -517,7 +556,8 @@
 "failed": 21,
 "data_issue": 36,
 "actual_failure": 22,
-"active_days": 4
+"active_days": 4,
+"website_down": 0
 },
 {
 "week_start": "2026-09-14",
@@ -530,7 +570,8 @@
 "failed": 40,
 "data_issue": 51,
 "actual_failure": 39,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-09-21",
@@ -543,7 +584,8 @@
 "failed": 11,
 "data_issue": 10,
 "actual_failure": 2,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-09-28",
@@ -556,7 +598,8 @@
 "failed": 8,
 "data_issue": 10,
 "actual_failure": 1,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-10-05",
@@ -569,7 +612,8 @@
 "failed": 25,
 "data_issue": 13,
 "actual_failure": 31,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-10-12",
@@ -582,7 +626,8 @@
 "failed": 36,
 "data_issue": 30,
 "actual_failure": 17,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-10-19",
@@ -595,7 +640,8 @@
 "failed": 19,
 "data_issue": 16,
 "actual_failure": 18,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-10-26",
@@ -608,7 +654,8 @@
 "failed": 32,
 "data_issue": 24,
 "actual_failure": 12,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-11-02",
@@ -621,7 +668,8 @@
 "failed": 13,
 "data_issue": 22,
 "actual_failure": 17,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-11-09",
@@ -634,7 +682,8 @@
 "failed": 30,
 "data_issue": 24,
 "actual_failure": 66,
-"active_days": 6
+"active_days": 6,
+"website_down": 0
 },
 {
 "week_start": "2026-11-16",
@@ -647,7 +696,8 @@
 "failed": 27,
 "data_issue": 76,
 "actual_failure": 44,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-11-23",
@@ -660,7 +710,8 @@
 "failed": 6,
 "data_issue": 101,
 "actual_failure": 7,
-"active_days": 3
+"active_days": 3,
+"website_down": 0
 },
 {
 "week_start": "2026-11-30",
@@ -673,7 +724,8 @@
 "failed": 116,
 "data_issue": 94,
 "actual_failure": 25,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-12-07",
@@ -686,7 +738,8 @@
 "failed": 74,
 "data_issue": 47,
 "actual_failure": 29,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-12-14",
@@ -699,7 +752,8 @@
 "failed": 78,
 "data_issue": 53,
 "actual_failure": 25,
-"active_days": 5
+"active_days": 5,
+"website_down": 0
 },
 {
 "week_start": "2026-12-21",
@@ -710,8 +764,9 @@
 "attempted": 178,
 "successful": 50,
 "failed": 113,
-"data_issue": 5,
+"data_issue": 90,
 "actual_failure": 23,
-"active_days": 4
+"active_days": 4,
+"website_down": 85
 }
 ]

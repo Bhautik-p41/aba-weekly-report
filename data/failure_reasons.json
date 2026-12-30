@@ -13913,22 +13913,6 @@
 },
 {
 "week_start": "2026-12-21",
-"state": "(Unspecified)",
-"service": "WY Statutory Trust Annual Renewal",
-"reason": "Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026",
-"count": 73,
-"key": "2026-12-21|(Unspecified)|WY Statutory Trust Annual Renewal|Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026"
-},
-{
-"week_start": "2026-12-21",
-"state": "(Unspecified)",
-"service": "WY Statutory Trust Renewal Fulfillment",
-"reason": "Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026",
-"count": 2,
-"key": "2026-12-21|(Unspecified)|WY Statutory Trust Renewal Fulfillment|Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026"
-},
-{
-"week_start": "2026-12-21",
 "state": "A_EIN",
 "service": "EIN Application - Fulfillment",
 "reason": "Unspecified failure (see bot log)",
@@ -14054,5 +14038,21 @@
 "reason": "Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Report filing page. The page may be unavailab\u2026",
 "count": 10,
 "key": "2026-12-21|Wyoming|Annual List|Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Report filing page. The page may be unavailab\u2026"
+},
+{
+"week_start": "2026-12-21",
+"state": "Wyoming",
+"service": "WY Statutory Trust Annual Renewal",
+"reason": "Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026",
+"count": 73,
+"key": "2026-12-21|Wyoming|WY Statutory Trust Annual Renewal|Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026"
+},
+{
+"week_start": "2026-12-21",
+"state": "Wyoming",
+"service": "WY Statutory Trust Renewal Fulfillment",
+"reason": "Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026",
+"count": 2,
+"key": "2026-12-21|Wyoming|WY Statutory Trust Renewal Fulfillment|Failed to enter the Wyoming Annual Report Page - Bot - Unable to navigate to Wyoming Annual Trust Report filing page. The page may be una\u2026"
 }
 ]
