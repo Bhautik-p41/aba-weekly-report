@@ -148,6 +148,8 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 .p41 .kpi .capx { display: block; margin-top: 3px; }
 .p41 .tag-red { color: var(--p-ruby); background: color-mix(in srgb, var(--p-ruby) 14%, transparent); }
 .p41 .tag-amber { color: var(--p-amber); background: color-mix(in srgb, var(--p-amber) 16%, transparent); }
+.p41 .tag-wd { color: var(--p-navy); background: color-mix(in srgb, var(--p-navy) 13%, transparent); }
+.p41 #kpi-website-down b { color: var(--color-fg); font-weight: 700; }
 
 /* ---------- highlights ---------- */
 .p41 .hl { margin: 26px 0 0; padding: 0 4px; }
@@ -175,6 +177,8 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 .p41 .donut-center { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
 .p41 .donut-center .big { font-weight: 800; font-size: 1.6rem; letter-spacing: -0.02em; line-height: 1; }
 .p41 .donut-legend .tag { margin-left: 6px; vertical-align: 1px; }
+.p41 .donut-legend .wdrow { font-size: 0.8rem; color: var(--color-fg-muted); margin-top: -4px; }
+.p41 .donut-legend span.wdrow:not(.n):not(.p) { padding-left: 16px; }
 .p41 .donut-legend .tot { border-top: 1px solid var(--p-line); padding-top: 8px; font-weight: 700; }
 .p41 .donut-legend .p.tot { font-weight: 700; }
 .p41 .donut-center .small { font-size: 0.72rem; color: var(--color-fg-muted); margin-top: 3px; }
@@ -203,6 +207,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
 .p41 td.svc { min-width: 150px; }
 .p41 td.ok { color: var(--p-green); font-weight: 700; }
 .p41 td.zero { color: var(--color-fg-muted); }
+.p41 td.wd::after { content: attr(data-wd); display: block; width: max-content; margin: 2px 0 0 auto; font-size: 0.62rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; white-space: nowrap; color: var(--p-navy); background: color-mix(in srgb, var(--p-navy) 13%, transparent); }
 .p41 td.rate { min-width: 150px; }
 .p41 .ratebar { display: flex; align-items: center; gap: 10px; }
 .p41 .ratebar .bar { flex: 1 1 60px; height: 6px; border-radius: 3px; background: var(--p-bar-muted); overflow: hidden; }

@@ -80,7 +80,7 @@
   dash.calc('week_kpis', {
     inputs: ['weeks'],
     title: 'Weekly KPIs',
-    description: 'Success rate = successful ÷ requested. Overall success = successful ÷ (requested − data issues): the success rate on filings the bot could actually complete, since data issues are input problems; capped at 100%.',
+    description: 'Success rate = successful ÷ requested. Overall success = successful ÷ (requested − data issues): the success rate on filings the bot could actually complete, since data issues are input problems; capped at 100%. Filings stopped because a state website was down (website_down) are included in data issues.',
     fn: (weeks) => {
       const n = (v) => Number(v) || 0;
       const rows = [...weeks].sort((a, b) => (a.week_start < b.week_start ? -1 : 1));
@@ -90,7 +90,7 @@
         return {
           week_start: w.week_start, week_end: w.week_end, label: w.label,
           requested: req, attempted: n(w.attempted), successful: n(w.successful), failed: n(w.failed),
-          data_issue: n(w.data_issue), actual_failure: n(w.actual_failure), active_days: n(w.active_days),
+          data_issue: n(w.data_issue), website_down: n(w.website_down), actual_failure: n(w.actual_failure), active_days: n(w.active_days),
           success_rate: req ? n(w.successful) / req : 0,
           data_issue_rate: req ? Math.min(1, n(w.data_issue) / req) : 0,
           eligible: eligible,
@@ -205,6 +205,13 @@
   const colorOf = { successful: () => css('--p-blue'), data_issue: () => css('--p-amber'), actual_failure: () => css('--p-ruby') };
   const KEYS = ['successful', 'data_issue', 'actual_failure'];
   const NAMES = { successful: 'Successful', data_issue: 'Data issues', actual_failure: 'Actual bot failures' };
+  // website_down = the part of data_issue caused by a state website that was down; shown as a tag, only when there is any
+  const WD_TAG = '<span class="tag tag-wd">Website down</span>';
+  const keyRows = (r) => KEYS.map((kk) => tipRow(colorOf[kk](), NAMES[kk], fmtInt(r[kk])) + (kk === 'data_issue' && n0(r.website_down) > 0 ? tipRow(null, 'of which website down', fmtInt(r.website_down)) : '')).join('');
+  function tagWebsiteDown(td, r) {
+    const wd = n0(r.website_down); if (wd <= 0) return td;
+    td.classList.add('wd'); td.dataset.wd = wd >= n0(r.data_issue) ? 'Website down' : `${fmtInt(wd)} website down`; return td;
+  }
 
   // ---------- records in the source sheet (opens the matching rows of "Bot Processing Data" in a new tab) ----------
   const SHEET = { id: '1MYS5uFP98sC8SKEyWMx2gqQgsGJTbV4cogqcWTJj4cY', gid: '1124596553' };
@@ -314,7 +321,7 @@
     if (!k) { el.innerHTML = '<span class="dash-skeleton">Loading the week’s figures…</span>'; return; }
     const m = (field, text, cls) => `<span class="${cls || ''}" data-source="week_kpis" data-field="${field}" data-where="week_start=${enc(k.week_start)}">${esc(text)}</span>`;
     const rateDelta = k.delta_success_rate === null ? '' : ` ${m('delta_success_rate', fmtPts(k.delta_success_rate))} vs ${esc(k.prev_label)}`;
-    el.innerHTML = `<b class="wk">${esc(k.label)}</b>: ${m('requested', fmtInt(k.requested), 'b')} filings requested, ${m('successful', fmtInt(k.successful))} completed (${m('success_rate', fmtPct(k.success_rate))} success rate${rateDelta}). ${m('failed', fmtInt(k.failed))} failed — ${m('data_issue', fmtInt(k.data_issue))} data issues, ${m('actual_failure', fmtInt(k.actual_failure))} actual bot failures.`;
+    el.innerHTML = `<b class="wk">${esc(k.label)}</b>: ${m('requested', fmtInt(k.requested), 'b')} filings requested, ${m('successful', fmtInt(k.successful))} completed (${m('success_rate', fmtPct(k.success_rate))} success rate${rateDelta}). ${m('failed', fmtInt(k.failed))} failed — ${m('data_issue', fmtInt(k.data_issue))} data issues${k.website_down > 0 ? ` (${m('website_down', fmtInt(k.website_down))} website down)` : ''}, ${m('actual_failure', fmtInt(k.actual_failure))} actual bot failures.`;
     if (animate && DUR) { el.classList.remove('reveal'); void el.offsetWidth; el.classList.add('reveal'); }
   }
 
@@ -327,6 +334,11 @@
       setWhere(el, 'week_start', k.week_start);
       const v = k[metric];
       countTo(el, metric, v, metric === 'success_rate' || metric === 'overall_success' ? fmtPct : fmtInt, animate);
+    }
+    const wdBox = $('#kpi-website-down');
+    if (wdBox) {
+      wdBox.hidden = !(k && k.website_down > 0);
+      wdBox.innerHTML = wdBox.hidden ? '' : `${WD_TAG} <b data-source="week_kpis" data-field="website_down" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.website_down))}</b> of these`;
     }
     const ov = $('#kpi-overall-sub');
     if (ov) { if (k) { ov.innerHTML = `<span data-source="week_kpis" data-field="successful" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.successful))}</span> of <span data-source="week_kpis" data-field="eligible" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.eligible))}</span> eligible filings<br><span class="formula">= successful ÷ (requested <span data-source="week_kpis" data-field="requested" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.requested))}</span> − data issues <span data-source="week_kpis" data-field="data_issue" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.data_issue))}</span>)</span>`; } else ov.textContent = ''; }
@@ -358,7 +370,7 @@
     const w = (src, field, whereK, whereV, text, cls) => `<span class="${cls || ''}" data-source="${src}" data-field="${field}" data-where="${whereK}=${enc(whereV)}">${esc(text)}</span>`;
     const link = (r, status) => `<a class="rl" href="${esc(recordsUrl({ ...weekP(k), state: r.state, service: r.service, status: status || 'all' }))}" target="_blank" rel="noopener" title="${TITLE_RECORDS}">${esc(r.state)} · ${esc(r.service)}</a>`;
     const wk = (field, text) => w('week_kpis', field, 'week_start', k.week_start, text);
-    items.push({ c: 'var(--p-green)', html: `<b>Overall success ${wk('overall_success', fmtPct(k.overall_success))}</b>: of ${wk('eligible', fmtInt(k.eligible))} filings the bots could complete (${wk('requested', fmtInt(k.requested))} requested minus ${wk('data_issue', fmtInt(k.data_issue))} with data issues), ${wk('successful', fmtInt(k.successful))} were completed.` });
+    items.push({ c: 'var(--p-green)', html: `<b>Overall success ${wk('overall_success', fmtPct(k.overall_success))}</b>: of ${wk('eligible', fmtInt(k.eligible))} filings the bots could complete (${wk('requested', fmtInt(k.requested))} requested minus ${wk('data_issue', fmtInt(k.data_issue))} with data issues${k.website_down > 0 ? `, ${wk('website_down', fmtInt(k.website_down))} of them website down` : ''}), ${wk('successful', fmtInt(k.successful))} were completed.` });
     const top = bd.slice().sort((a, b) => n0(b.requested) - n0(a.requested))[0];
     if (top) {
       const rt = rates.get(top.key);
@@ -368,7 +380,7 @@
     if (busy) items.push({ c: 'var(--p-navy)', html: `Busiest day: <b><a class="rl" href="${esc(recordsUrl({ day: String(busy.date).slice(0, 10) }))}" target="_blank" rel="noopener" title="${TITLE_RECORDS}">${esc(fmtDay(parseDay(busy.date)))}</a></b> with ${w('daily', 'requested', 'date', busy.date, fmtInt(busy.requested))} requested, over ${wk('active_days', fmtInt(k.active_days))} active days.` });
     const di = bd.slice().sort((a, b) => n0(b.data_issue) - n0(a.data_issue))[0];
     if (di && n0(di.data_issue) > 0) {
-      items.push({ c: 'var(--p-amber)', html: `Data issues (input or external, not the bot): mostly <b>${link(di, 'failed')}</b> — ${w('weekly_breakdown', 'data_issue', 'key', di.key, fmtInt(di.data_issue))}.${di.note_data_issue ? ' ' + w('weekly_breakdown', 'note_data_issue', 'key', di.key, di.note_data_issue, 'q') : ''}` });
+      items.push({ c: 'var(--p-amber)', html: `Data issues (input or external, not the bot): mostly <b>${link(di, 'failed')}</b> — ${w('weekly_breakdown', 'data_issue', 'key', di.key, fmtInt(di.data_issue))}.${n0(di.website_down) > 0 ? ' ' + WD_TAG : ''}${di.note_data_issue ? ' ' + w('weekly_breakdown', 'note_data_issue', 'key', di.key, n0(di.website_down) > 0 ? di.note_data_issue.replace(/^Website down: /, '') : di.note_data_issue, 'q') : ''}` });
     }
     const act = bd.slice().sort((a, b) => n0(b.actual_failure) - n0(a.actual_failure))[0];
     if (act && n0(act.actual_failure) > 0) {
@@ -392,7 +404,7 @@
     const rows = d3.range(7).map((i) => {
       const d = new Date(start); d.setUTCDate(d.getUTCDate() + i);
       const key = isoDay(d), r = byD.get(key);
-      return { date: key, d, has: !!r, requested: r ? n0(r.requested) : 0, successful: r ? n0(r.successful) : 0, failed: r ? n0(r.failed) : 0, data_issue: r ? n0(r.data_issue) : 0, actual_failure: r ? n0(r.actual_failure) : 0 };
+      return { date: key, d, has: !!r, requested: r ? n0(r.requested) : 0, successful: r ? n0(r.successful) : 0, failed: r ? n0(r.failed) : 0, data_issue: r ? n0(r.data_issue) : 0, website_down: r ? n0(r.website_down) : 0, actual_failure: r ? n0(r.actual_failure) : 0 };
     });
     const day = dash.params().day;
     const W = Math.max(280, box.clientWidth), H = 260, tipc = tooltipFor(box);
@@ -422,7 +434,7 @@
       if (!r.has) g.append('text').attr('x', x(r.date) + bw / 2).attr('y', y(0) - 6).attr('text-anchor', 'middle').attr('font-size', 10).style('fill', 'var(--color-fg-muted)').text('no runs');
       if (r.has && r.date === day) g.append('rect').attr('x', x(r.date) - 3).attr('y', y(acc) - 3).attr('width', bw + 6).attr('height', y(0) - y(acc) + 6).attr('fill', 'none').style('stroke', 'var(--p-ruby)').attr('stroke-width', 2).attr('rx', 5);
       g.append('rect').attr('x', x(r.date)).attr('y', 12).attr('width', bw).attr('height', H - 46).attr('fill', 'transparent')
-        .on('mousemove', (evt) => { if (!r.has) { tipc.hide(); return; } tipc.show(evt, `<div class="t">${esc(fmtDayLong(r.d))}</div>${tipRow(null, 'Requested', fmtInt(r.requested))}${KEYS.map((kk) => tipRow(colorOf[kk](), NAMES[kk], fmtInt(r[kk]))).join('')}${tipRow(null, 'Failed', fmtInt(r.failed))}`); })
+        .on('mousemove', (evt) => { if (!r.has) { tipc.hide(); return; } tipc.show(evt, `<div class="t">${esc(fmtDayLong(r.d))}</div>${tipRow(null, 'Requested', fmtInt(r.requested))}${keyRows(r)}${tipRow(null, 'Failed', fmtInt(r.failed))}`); })
         .on('mouseleave', () => tipc.hide())
         .on('click', () => { if (!r.has) return; dash.setParams({ day: r.date }); openRecords({ day: r.date }); });
     }
@@ -444,7 +456,7 @@
     const g = svg.append('g').attr('transform', `translate(${R},${R})`);
     const tipc = tooltipFor(box);
     const paths = g.selectAll('path').data(pie(total ? data : data.map((d) => ({ ...d, value: 0 })))).join('path').style('fill', (d) => colorOf[d.data.key]())
-      .on('mousemove', (evt, d) => tipc.show(evt, `<div class="t">${esc(k.label)}</div>${tipRow(colorOf[d.data.key](), NAMES[d.data.key], fmtInt(d.data.value) + (total ? ' · ' + fmtPct(d.data.value / total) : ''))}`))
+      .on('mousemove', (evt, d) => tipc.show(evt, `<div class="t">${esc(k.label)}</div>${tipRow(colorOf[d.data.key](), NAMES[d.data.key], fmtInt(d.data.value) + (total ? ' · ' + fmtPct(d.data.value / total) : ''))}${d.data.key === 'data_issue' && k.website_down > 0 ? tipRow(null, 'of which website down', fmtInt(k.website_down)) : ''}`))
       .on('mouseleave', () => tipc.hide())
       .style('cursor', 'pointer')
       .on('click', (evt, d) => openRecords({ ...weekP(k), status: d.data.key === 'successful' ? 'success' : 'failed' }));
@@ -455,7 +467,8 @@
     center.innerHTML = `<div class="big good" data-source="week_kpis" data-field="overall_success" data-where="week_start=${enc(k.week_start)}">${esc(fmtPct(k.overall_success))}</div><div class="small">overall success</div>`;
     box.appendChild(center);
     const LEG = { successful: 'Successful', data_issue: 'Data issues <span class="tag tag-red">Not the bot</span>', actual_failure: 'Bot failures' };
-    legend.innerHTML = KEYS.map((kk) => `<span><i class="sw" style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${colorOf[kk]()};margin-right:6px;vertical-align:-1px"></i>${LEG[kk]}</span><span class="n" data-source="weeks" data-field="${kk}" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(n0(k[kk])))}</span><span class="p">${total ? esc(fmtPct(Math.max(0, n0(k[kk])) / total)) : ''}</span>`).join('')
+    legend.innerHTML = KEYS.map((kk) => `<span><i class="sw" style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${colorOf[kk]()};margin-right:6px;vertical-align:-1px"></i>${LEG[kk]}</span><span class="n" data-source="weeks" data-field="${kk}" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(n0(k[kk])))}</span><span class="p">${total ? esc(fmtPct(Math.max(0, n0(k[kk])) / total)) : ''}</span>`
+      + (kk === 'data_issue' && k.website_down > 0 ? `<span class="wdrow">of which ${WD_TAG}</span><span class="n wdrow" data-source="week_kpis" data-field="website_down" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.website_down))}</span><span class="p wdrow">${total ? esc(fmtPct(k.website_down / total)) : ''}</span>` : '')).join('')
       + `<span class="tot" title="Successful ÷ (requested − data issues)"><i class="sw" style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${css('--p-green')};margin-right:6px;vertical-align:-1px"></i>Overall success</span><span class="n tot"><span data-source="week_kpis" data-field="successful" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.successful))}</span> / <span data-source="week_kpis" data-field="eligible" data-where="week_start=${enc(k.week_start)}">${esc(fmtInt(k.eligible))}</span></span><span class="p tot good" data-source="week_kpis" data-field="overall_success" data-where="week_start=${enc(k.week_start)}">${esc(fmtPct(k.overall_success))}</span>`;
   }
 
@@ -474,7 +487,7 @@
       const tr = document.createElement('tr'); tr.dataset.key = r.key; tr.style.cursor = 'pointer'; tr.title = TITLE_RECORDS;
       const num = (v, cls) => { const td = document.createElement('td'); td.className = 'n' + (cls ? ' ' + cls : '') + (n0(v) === 0 ? ' zero' : ''); td.textContent = fmtInt(n0(v)); return td; };
       const txt = (v, cls) => { const td = document.createElement('td'); td.className = cls || ''; td.textContent = v ?? ''; return td; };
-      tr.append(txt(r.state, 'state'), txt(r.service, 'svc'), num(r.requested), num(r.attempted, 'narrow-hide'), num(r.successful, 'ok'), num(r.failed), num(r.data_issue), num(r.actual_failure));
+      tr.append(txt(r.state, 'state'), txt(r.service, 'svc'), num(r.requested), num(r.attempted, 'narrow-hide'), num(r.successful, 'ok'), num(r.failed), tagWebsiteDown(num(r.data_issue), r), num(r.actual_failure));
       const rate = document.createElement('td'); rate.className = 'rate';
       rate.innerHTML = `<div class="ratebar ${r.success_rate >= 0.8 ? 'hi' : ''}"><div class="bar"><i></i></div><span>${esc(fmtPct(r.success_rate))}</span></div>`;
       tr.appendChild(rate);
@@ -551,7 +564,7 @@
       }
       if (r.week_start === week) g.append('rect').attr('x', x(r.week_start) - 3).attr('y', y(acc) - 3).attr('width', bw + 6).attr('height', y(0) - y(acc) + 6).attr('fill', 'none').style('stroke', 'var(--p-navy)').attr('stroke-width', 1.5).attr('stroke-dasharray', '3 3').attr('rx', 5);
       g.append('rect').attr('x', x(r.week_start)).attr('y', 14).attr('width', bw).attr('height', H - 54).attr('fill', 'transparent').style('cursor', 'pointer')
-        .on('mousemove', (evt) => tipc.show(evt, `<div class="t">${esc(r.label)}</div>${tipRow(null, 'Requested', fmtInt(r.requested))}${KEYS.map((kk) => tipRow(colorOf[kk](), NAMES[kk], fmtInt(r[kk]))).join('')}${tipRow(css('--p-green'), 'Overall success', fmtPct(r.overall_success))}${tipRow(css('--p-cerulean'), 'Success rate', fmtPct(r.success_rate))}`))
+        .on('mousemove', (evt) => tipc.show(evt, `<div class="t">${esc(r.label)}</div>${tipRow(null, 'Requested', fmtInt(r.requested))}${keyRows(r)}${tipRow(css('--p-green'), 'Overall success', fmtPct(r.overall_success))}${tipRow(css('--p-cerulean'), 'Success rate', fmtPct(r.success_rate))}`))
         .on('mouseleave', () => tipc.hide())
         .on('click', () => dash.setParams({ week: r.week_start, day: null }));
     }
@@ -610,7 +623,7 @@
     const sub = $('#dd-sub');
     if (dr) {
       const m = (f, v) => `<span data-source="daily" data-field="${f}" data-where="date=${enc(day)}">${esc(fmtInt(n0(v)))}</span>`;
-      sub.innerHTML = `${m('requested', dr.requested)} requested · ${m('successful', dr.successful)} successful · ${m('failed', dr.failed)} failed (${m('data_issue', dr.data_issue)} data issues, ${m('actual_failure', dr.actual_failure)} actual bot failures)`;
+      sub.innerHTML = `${m('requested', dr.requested)} requested · ${m('successful', dr.successful)} successful · ${m('failed', dr.failed)} failed (${m('data_issue', dr.data_issue)} data issues${n0(dr.website_down) > 0 ? `, ${m('website_down', dr.website_down)} of them website down` : ''}, ${m('actual_failure', dr.actual_failure)} actual bot failures)`;
     } else sub.textContent = '';
     const tbody = $('#dd-table tbody');
     if (ddD.status !== 'ok') { tbody.replaceChildren(); return; }
@@ -620,7 +633,7 @@
       const tr = document.createElement('tr'); tr.dataset.key = r.key; tr.style.cursor = 'pointer'; tr.title = TITLE_RECORDS;
       const num = (v, cls) => { const td = document.createElement('td'); td.className = 'n' + (cls ? ' ' + cls : '') + (n0(v) === 0 ? ' zero' : ''); td.textContent = fmtInt(n0(v)); return td; };
       const txt = (v, cls) => { const td = document.createElement('td'); td.className = cls || ''; td.textContent = v ?? ''; return td; };
-      tr.append(txt(r.state, 'state'), txt(r.service, 'svc'), num(r.requested), num(r.attempted, 'narrow-hide'), num(r.successful, 'ok'), num(r.failed), num(r.data_issue), num(r.actual_failure), txt(r.notes, 'notes'));
+      tr.append(txt(r.state, 'state'), txt(r.service, 'svc'), num(r.requested), num(r.attempted, 'narrow-hide'), num(r.successful, 'ok'), num(r.failed), tagWebsiteDown(num(r.data_issue), r), num(r.actual_failure), txt(r.notes, 'notes'));
       frag.appendChild(tr);
     }
     tbody.replaceChildren(frag);
