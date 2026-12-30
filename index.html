@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css?v=33737d2f">
-<link rel="stylesheet" href="assets/site.css?v=d83e1eef">
+<link rel="stylesheet" href="assets/site.css?v=79e01353">
 <script>(function(){try{var t=localStorage.getItem('aba-theme');if(t!=='light'&&t!=='dark')t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
 <body>
@@ -187,7 +187,7 @@
     <div class="kpi reveal" style="--kc: var(--p-cerulean)"><div class="lbl">Bot attempts</div><div class="val" data-source="week_kpis" data-field="attempted" data-metric="attempted">—</div><div class="cap">runs, incl. retries</div></div>
     <div class="kpi reveal" style="--kc: var(--p-blue)"><div class="lbl">Successful</div><div class="val" data-source="week_kpis" data-field="successful" data-metric="successful">—</div><div class="cap">filings completed</div></div>
     <div class="kpi reveal" style="--kc: var(--p-mint)"><div class="lbl">Success rate</div><div class="val" data-source="week_kpis" data-field="success_rate" data-metric="success_rate">—</div><div class="cap">successful ÷ requested</div></div>
-    <div class="kpi reveal" style="--kc: var(--p-ruby)"><div class="lbl">Data issues</div><div class="val" data-source="week_kpis" data-field="data_issue" data-metric="data_issue">—</div><div class="cap"><span class="tag tag-red">Not the bot</span><span class="capx">input or external data</span></div></div>
+    <div class="kpi reveal" style="--kc: var(--p-ruby)"><div class="lbl">Data issues</div><div class="val" data-source="week_kpis" data-field="data_issue" data-metric="data_issue">—</div><div class="cap"><span class="tag tag-red">Not the bot</span><span class="capx">input or external data</span><span class="capx" id="kpi-website-down" hidden></span></div></div>
     <div class="kpi reveal" style="--kc: var(--p-amber)"><div class="lbl">Actual bot failures</div><div class="val" data-source="week_kpis" data-field="actual_failure" data-metric="actual_failure">—</div><div class="cap"><span class="tag tag-amber">Bot / website issue</span></div></div>
     <div class="kpi reveal good" style="--kc: var(--p-green)"><div class="lbl">Overall success</div><div class="val" data-source="week_kpis" data-field="overall_success" data-metric="overall_success">—</div><div class="cap" id="kpi-overall-sub"></div></div>
   </section>
@@ -303,6 +303,7 @@
       <div><b>Bot attempts</b> — bot runs, including re-attempts of the same filing.</div>
       <div><b>Successful</b> — filings the bot completed.</div>
       <div><b>Failed</b> — filings the bot did not complete, reviewed each week and split into <b>data issues</b> (the input data or access was the problem) and <b>actual bot failures</b> (the website or the bot was the problem).</div>
+      <div><b>Website down</b> — a state website was unavailable, so the filing could not go ahead. These count as data issues and carry their own <span class="tag tag-wd">Website down</span> tag, so an outage is not held against the bot.</div>
       <div><b>Daily figures</b> count each day’s activity, so a filing retried on two days appears on both days and daily bars can add up to more than the week’s total.</div>
       <div><b>Success rate</b> — successful ÷ requested.</div>
       <div><b>Overall success</b> — successful ÷ (requested − data issues): the success rate on the filings the bot could actually complete, since data issues are input problems rather than bot problems.</div>
@@ -315,6 +316,6 @@
 </main>
 <script src="assets/d3.min.js?v=f2094bbf"></script>
 <script src="assets/site.js?v=da735b81"></script>
-<script src="assets/app.js?v=73e6d11b"></script>
+<script src="assets/app.js?v=e1883dd4"></script>
 </body>
 </html>
